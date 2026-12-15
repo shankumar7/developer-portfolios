@@ -14,6 +14,10 @@ This repo can serve as inspiration for your portfolio!
 
 [Developer Portfolios Website](https://6e87v.hatchboxapp.com)
 
+## Architecture diagram
+
+[![Architecture diagram for shankumar7/developer-portfolios](https://gitdiagram.com/shankumar7/developer-portfolios/diagram.png)](https://gitdiagram.com/shankumar7/developer-portfolios)
+
 ## Current Portfolio Count: 2125
 
 **Jump to:** [A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) | [G](#g) | [H](#h) | [I](#i)
